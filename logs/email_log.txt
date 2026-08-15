@@ -1,0 +1,280 @@
+[2026-07-07 11:03:09] TO: ruslan@gmail.com | SUBJECT: Salary Advance Update: Approved
+BODY: 
+<p>Dear Ruslan,</p><p>Your request for an advance of Rs. 10,000.00 has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:01] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:07] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:13] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:19] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:24] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:29] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:36] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:42] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:48] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:54] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:45:59] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:08] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:14] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:20] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:25] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:31] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:36] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:42] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:48] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:46:54] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:00] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:06] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:14] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:21] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:26] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:30] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:35] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:40] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:44] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:48] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:47:52] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-02-15 to 2026-10-02</p><p><strong>Reason:</strong> fever</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:49:29] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 50,000.00</p><p><strong>Target Date:</strong> 2026-07-14</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:49:35] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 50,000.00</p><p><strong>Target Date:</strong> 2026-07-14</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 18:49:40] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 50,000.00</p><p><strong>Target Date:</strong> 2026-07-14</p>
+SMTP ERROR: SMTP Error: Could not authenticate.
+========================================================================
+[2026-07-14 23:49:04] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 15,000.00</p><p><strong>Target Date:</strong> 2026-07-14</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:49:56] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 72,000.00</p><p><strong>Target Date:</strong> 2026-06-14</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:50:34] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: Rashidha
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> Rashidha</p><p><strong>Amount:</strong> Rs. 8,000.00</p><p><strong>Target Date:</strong> 2026-07-14</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:52:49] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: Rashidha
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> Rashidha (EMP001)</p><p><strong>Leave Type:</strong> Casual</p><p><strong>Interval:</strong> 2026-06-14 to 2026-06-17</p><p><strong>Reason:</strong> Headache</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:56:45] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: R.M.Kumar
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> R.M.Kumar (EMP003)</p><p><strong>Leave Type:</strong> Annual</p><p><strong>Interval:</strong> 2026-02-10 to 2026-03-05</p><p><strong>Reason:</strong> personal reasons</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:57:16] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: R.M.Kumar
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> R.M.Kumar</p><p><strong>Amount:</strong> Rs. 2,500.00</p><p><strong>Target Date:</strong> 2026-05-13</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-14 23:59:38] TO: hr@gmail.com | SUBJECT: Leave Request Submitted: R.M.Kumar
+BODY: 
+<h3>Leave Request Submitted</h3><p><strong>Staff:</strong> R.M.Kumar (EMP003)</p><p><strong>Leave Type:</strong> Sick</p><p><strong>Interval:</strong> 2026-06-16 to 2026-06-30</p><p><strong>Reason:</strong> cough</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 00:00:25] TO: hr@gmail.com | SUBJECT: Salary Advance Requested: R.M.Kumar
+BODY: 
+<h3>Advance Payment Request</h3><p><strong>Staff:</strong> R.M.Kumar</p><p><strong>Amount:</strong> Rs. 55,000.00</p><p><strong>Target Date:</strong> 2026-04-15</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:34:39] TO: kumar@gmail.com | SUBJECT: Salary Advance Update: Approved
+BODY: 
+<p>Dear R.M.Kumar,</p><p>Your request for an advance of Rs. 55,000.00 has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:34:52] TO: ruslan@gmail.com | SUBJECT: Salary Advance Update: Approved
+BODY: 
+<p>Dear Rashidha,</p><p>Your request for an advance of Rs. 15,000.00 has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:35:10] TO: kumar@gmail.com | SUBJECT: Salary Advance Update: Approved
+BODY: 
+<p>Dear R.M.Kumar,</p><p>Your request for an advance of Rs. 2,500.00 has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:35:23] TO: ruslan@gmail.com | SUBJECT: Salary Advance Update: Rejected
+BODY: 
+<p>Dear Rashidha,</p><p>Your request for an advance of Rs. 50,000.00 has been <strong>Rejected</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:35:51] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Approved
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:35:56] TO: kumar@gmail.com | SUBJECT: Leave Request Decision: Rejected
+BODY: 
+<p>Dear R.M.Kumar,</p><p>Your leave request for the period <strong>2026-06-16 to 2026-06-30</strong> has been <strong>Rejected</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:36:06] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Approved
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-06-14 to 2026-06-17</strong> has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:36:13] TO: kumar@gmail.com | SUBJECT: Leave Request Decision: Approved
+BODY: 
+<p>Dear R.M.Kumar,</p><p>Your leave request for the period <strong>2026-02-10 to 2026-03-05</strong> has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:36:26] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Approved
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:36:37] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Approved
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Approved</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:36:49] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Rejected
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Rejected</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:37:09] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Rejected
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Rejected</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
+[2026-07-15 08:37:19] TO: ruslan@gmail.com | SUBJECT: Leave Request Decision: Rejected
+BODY: 
+<p>Dear Rashidha,</p><p>Your leave request for the period <strong>2026-02-15 to 2026-10-02</strong> has been <strong>Rejected</strong>.</p>
+SMTP ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+========================================================================
